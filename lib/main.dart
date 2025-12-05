@@ -4,7 +4,7 @@ import 'package:xo_game/game/game.dart';
 import 'home/home_screen.dart';
 
 void main() {
-  runApp( MyApp());
+  runApp( MyApp()); //
 }
 
 class MyApp extends StatelessWidget {
